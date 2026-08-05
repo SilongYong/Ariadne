@@ -8,6 +8,8 @@ Sycara, and Yaqi Xie.
 
 [[Paper](ariadne.pdf)] [[Blog post](https://silongyong.github.io/blog/ariadne.html)]
 
+![Ariadne method overview](teaser.png)
+
 ## Code availability
 
 This initial release contains the paper and citation information. The code will
