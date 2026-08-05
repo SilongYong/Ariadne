@@ -20,12 +20,12 @@ be released upon acceptance of the paper.
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{yong2026ariadne,
-  title        = {Trajectory Planning without Trajectory Data: A Manifold-Guided Approach},
-  author       = {Yong, Silong and Liu, Anji and Dai, Cunxi and Busart, Carl and Shi, Guanya and Du, Yilun and Sycara, Katia and Xie, Yaqi},
-  year         = {2026},
-  howpublished = {Preprint},
-  url          = {https://github.com/SilongYong/Ariadne}
+@misc{yong2026trajectory,
+  title  = {Trajectory Planning without Trajectory Data: A Manifold-Guided Approach},
+  author = {Yong, Silong and Liu, Anji and Dai, Cunxi and Busart, Carl and Shi, Guanya and Du, Yilun and Sycara, Katia and Xie, Yaqi},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://github.com/SilongYong/Ariadne}
 }
 ```
 
