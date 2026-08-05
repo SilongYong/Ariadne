@@ -10,9 +10,8 @@ Sycara, and Yaqi Xie.
 
 ## Code availability
 
-This initial release contains the paper and citation information. The paper is
-currently under review, and the implementation will be released after the
-review process.
+This initial release contains the paper and citation information. The code will
+be released upon acceptance of the paper.
 
 ## Citation
 
