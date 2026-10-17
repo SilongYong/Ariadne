@@ -6,14 +6,14 @@ Manifold-Guided Approach**.
 Silong Yong, Anji Liu, Cunxi Dai, Carl Busart, Guanya Shi, Yilun Du, Katia
 Sycara, and Yaqi Xie.
 
-[[Paper](ariadne.pdf)] [[Blog post](https://silongyong.github.io/blog/ariadne.html)]
+[[Paper](https://arxiv.org/abs/2610.08863)] [[Blog post](https://silongyong.github.io/blog/ariadne.html)]
 
 ![Ariadne method overview](teaser.png)
 
 ## Code availability
 
-This initial release contains the paper and citation information. The code will
-be released upon acceptance of the paper.
+This initial release contains the paper and citation information. We plan to
+release the code by the end of November 2026.
 
 ## Citation
 
@@ -24,8 +24,11 @@ If you find this work useful, please cite:
   title  = {Trajectory Planning without Trajectory Data: A Manifold-Guided Approach},
   author = {Yong, Silong and Liu, Anji and Dai, Cunxi and Busart, Carl and Shi, Guanya and Du, Yilun and Sycara, Katia and Xie, Yaqi},
   year   = {2026},
-  note   = {Preprint},
-  url    = {https://github.com/SilongYong/Ariadne}
+  eprint = {2610.08863},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  note   = {Accepted at NeurIPS 2026},
+  url    = {https://arxiv.org/abs/2610.08863}
 }
 ```
 
