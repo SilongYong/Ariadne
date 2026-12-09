@@ -1,0 +1,2 @@
+# Optional simulator for YAM collision evaluation and rendering.
+mujoco==3.2.7

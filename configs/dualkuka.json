@@ -1,0 +1,41 @@
+{
+  "nv7": {
+    "train_hdf5": "nv7_train_ee_euler.hdf5",
+    "eval_hdf5": "nv7_eval_ee_euler.hdf5",
+    "joint_hdf5": "nv7_eval_joints.hdf5",
+    "checkpoint": "dualkuka/nv7_flow.pth",
+    "proj_scale": 0.5,
+    "norm_scale": -20.0,
+    "wall_half_extent": 0.14,
+    "arc_size": 0.02,
+    "seed": 0,
+    "num_problems": 200,
+    "num_refinements": 1
+  },
+  "hExt22": {
+    "train_hdf5": "hExt22_train_ee_euler.hdf5",
+    "eval_hdf5": "hExt22_eval_ee_euler.hdf5",
+    "joint_hdf5": "hExt22_eval_joints.hdf5",
+    "checkpoint": "dualkuka/hExt22_flow.pth",
+    "proj_scale": 0.7,
+    "norm_scale": -25.0,
+    "wall_half_extent": 0.22,
+    "arc_size": 0.02,
+    "seed": 0,
+    "num_problems": 200,
+    "num_refinements": 1
+  },
+  "nv5": {
+    "train_hdf5": "nv5_train_ee_euler.hdf5",
+    "eval_hdf5": "nv5_eval_ee_euler.hdf5",
+    "joint_hdf5": "nv5_eval_joints.hdf5",
+    "checkpoint": "dualkuka/nv5_flow.pth",
+    "proj_scale": 0.9,
+    "norm_scale": -12.0,
+    "wall_half_extent": 0.14,
+    "arc_size": 0.02,
+    "seed": 0,
+    "num_problems": 200,
+    "num_refinements": 1
+  }
+}

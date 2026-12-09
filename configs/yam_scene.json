@@ -1,0 +1,54 @@
+{
+  "name": "yam_table_block_reconstructed",
+  "provenance": "Reconstructed from the existing video scene; not the original paper collision environment.",
+  "robot_model": "../assets/yam/yam.xml",
+  "coordinate_frame": "Robot base and table top at z=0; add [0, 0, 0.75] to compare end-effector positions to stored dataset world coordinates.",
+  "dataset_world_offset": [
+    0,
+    0,
+    0.75
+  ],
+  "table": {
+    "center": [
+      0.12,
+      0,
+      -0.03
+    ],
+    "half_size": [
+      0.42,
+      0.55,
+      0.03
+    ]
+  },
+  "obstacles": [
+    {
+      "name": "block",
+      "center": [
+        0.26,
+        0,
+        0.135
+      ],
+      "half_size": [
+        0.1,
+        0.06,
+        0.135
+      ]
+    }
+  ],
+  "check_table": true,
+  "check_self_collision": false,
+  "contact_tolerance_m": 0.0,
+  "max_joint_step_rad": 0.02,
+  "endpoint_tolerance_rad": 0.1,
+  "camera": {
+    "lookat": [
+      0.06,
+      0,
+      0.36
+    ],
+    "distance": 2.05,
+    "azimuth": 150,
+    "elevation": -12
+  },
+  "self_collision_note": "Disabled by default: the closed-finger model has persistent finger-to-finger contacts. Raw self contacts are reported separately; enabling this option requires calibrating model contact exclusions."
+}

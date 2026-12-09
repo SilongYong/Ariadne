@@ -1,0 +1,67 @@
+[
+  {
+    "source": "code/model/model.py",
+    "target": "common/models.py",
+    "source_sha256": "88ddce55853d311e07ce682a138f61a41ed672492c9217c4014ddcbf35dcb18b"
+  },
+  {
+    "source": "code/dataset/maze_dataset.py",
+    "target": "common/datasets/maze.py",
+    "source_sha256": "116a02182ac47a37ed0f5dfaa6330442736cc5b49ec868dcef9d89787cb1adfa"
+  },
+  {
+    "source": "code/dataset/robot_dataset.py",
+    "target": "common/datasets/robot.py",
+    "source_sha256": "8b9d6fd1564f9471a9aa87b8e438f269377d732a8fb685f916344386d2be9bef"
+  },
+  {
+    "source": "code/dataset/dualkuka_dataset.py",
+    "target": "common/datasets/dualkuka.py",
+    "source_sha256": "04707ee8cd53f6082d004c625b1bddf9dccc7c71e1a6b09a465762678768d110"
+  },
+  {
+    "source": "shared/projection/utils/parametrized_curve.py",
+    "target": "common/planning/curves.py",
+    "source_sha256": "a03a315409bffa74f64d798c515feecd21bb2d056340dbd3bcc2def48fa8eacc"
+  },
+  {
+    "source": "maze_and_6dof_robot/maze/scripts/interpolate_maze.py",
+    "target": "common/planning/maze.py",
+    "source_sha256": "897eec4e3db96dd18f763ecd3f8c7e95236a86e565299c0165ee848bc9ba93b9"
+  },
+  {
+    "source": "maze_and_6dof_robot/robot_6dof/scripts/interpolate_robot.py",
+    "target": "common/planning/yam.py",
+    "source_sha256": "977d6bc95f1f0e32c62fb2b4d9d8257236a7aae4709cf2ccd28158da4afe5e9c"
+  },
+  {
+    "source": "scripts/projection/interpolate_dualkuka_in_euler_sobol.py",
+    "target": "common/planning/dualkuka.py",
+    "source_sha256": "6dd425d44f507e2206796db3d16feb01139dd93f164a55e4e783c5493e05ef0e"
+  },
+  {
+    "source": "maze_and_6dof_robot/maze/scripts/train_maze_seed.py",
+    "target": "experiments/maze/train.py",
+    "source_sha256": "ba8f99c713939c7a103634f3767214f21546bba9d7685cabe3eda423981582c1"
+  },
+  {
+    "source": "scripts/projection/train_dualkuka.py",
+    "target": "experiments/dualkuka/train.py",
+    "source_sha256": "dececfe53170646f0c934fba27d71d56518453238bb187f755c6c38817d7ba54"
+  },
+  {
+    "source": "scripts/projection/iterative_refine_dualkuka_euler_sobol.py",
+    "target": "experiments/dualkuka/evaluate.py",
+    "source_sha256": "430598d094a64e191839d77f567dcb7416f064c729762c73109786528f827d3c"
+  },
+  {
+    "source": "shared/potential-motion-plan-release/pb_diff_envs/pb_diff_envs/utils/dualkuka_ee_utils.py",
+    "target": "common/planning/kinematics.py",
+    "source_sha256": "adf86eee90a45e2281c5665a5bb70c672d77d520e15f63e57ef77a843ba0f267"
+  },
+  {
+    "source": "maze_and_6dof_robot/maze/scripts/full_procedure_maze.py",
+    "target": "common/planning/maze_rollout.py",
+    "source_sha256": "94ab36899dbbc727b7a96e2f404172895e8fb36c7d28493b06828481f0381dd2"
+  }
+]
