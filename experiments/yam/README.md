@@ -25,7 +25,7 @@ Evaluation checks training states, query endpoints, straight-line reference path
 | Block | x=[0.16, 0.36], y=[-0.06, 0.06], z=[0, 0.27] m |
 | Dataset world frame | Add (0, 0, 0.75) to scene end-effector positions |
 
-The block is reconstructed from the existing video setup. It is usable for evaluation and visualization but is not asserted to match the original paper scene exactly. Default validity checks include obstacle contacts, table contacts and joint limits. Self-contacts are reported separately and disabled as a validity condition by default because the closed gripper model has persistent finger contacts; enable `check_self_collision` only after calibrating the contact exclusions. Segments are checked by joint-linear interpolation with a maximum per-joint increment of 0.02 rad, not a continuous collision test.
+Default validity checks include obstacle contacts, table contacts and joint limits. Self-contacts are reported separately and disabled as a validity condition by default because the closed gripper model has persistent finger contacts; enable `check_self_collision` only after calibrating the contact exclusions. Segments are checked by joint-linear interpolation with a maximum per-joint increment of 0.02 rad, not a continuous collision test.
 
 A self-contained copy of the model and configuration is included in the data archive. To use it:
 
@@ -39,7 +39,3 @@ To render an image (requires a working OpenGL/EGL driver):
 MUJOCO_GL=egl python experiments/yam/evaluate.py \
   --num-problems 1 --render outputs/yam/scene.png
 ```
-
-## Limitations
-
-The current models work only for certain specific complex layouts. The failure cases described in the paper remain unresolved. Changing the obstacle configuration does not retrain the flow model.

@@ -10,4 +10,4 @@ Run scripts directly from the repository root after installing `requirements.txt
 
 ## Limitations
 
-The current models are effective only for certain specific complex layouts. Their performance should not be assumed to generalize to arbitrary layouts or environments. The failure cases discussed in the paper remain unresolved in this code release; the released code and checkpoints do not provide fixes for those cases.
+The current models are effective only for certain specific complex layouts. The failure cases discussed in the paper remain unresolved in this code release; the released code and checkpoints do not provide fixes for those cases.

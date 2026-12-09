@@ -9,7 +9,6 @@ Run the following from the **code repository root** (the directory containing `R
 ```bash
 cd /path/to/Ariadne
 tar -xzf ~/Downloads/ariadne-data.tar.gz
-sha256sum -c data/SHA256SUMS
 ```
 
 Replace `/path/to/Ariadne` with your cloned repository directory and `~/Downloads/ariadne-data.tar.gz` with the actual download path. Extraction creates `data/` and `checkpoints/` directly alongside `experiments/`:
@@ -74,4 +73,4 @@ The YAM scene reconstructs the existing video table/block setup; it is usable fo
 
 ## File integrity and limitations
 
-`data/file_manifest.json` records each file's purpose, verified structure, size and SHA-256. Training data supplies the normalization needed by its corresponding checkpoint. The current models work only for certain specific complex layouts, and the failure cases in the paper remain unresolved.
+`data/file_manifest.json` records each file's purpose, verified structure and size. Training data supplies the normalization needed by its corresponding checkpoint.
